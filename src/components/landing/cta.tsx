@@ -81,13 +81,22 @@ export function Cta() {
                 onSubmit={handleSubmit}
                 className="mx-auto mt-8 flex max-w-md flex-col gap-4 sm:flex-row"
               >
+                <label htmlFor="waitlist-email" className="sr-only">
+                  Email address
+                </label>
                 <Input
+                  id="waitlist-email"
                   type="email"
                   name="email"
+                  autoComplete="email"
                   placeholder="Enter your email address"
                   className="flex-1 border-slate-700 bg-slate-800 text-white placeholder:text-slate-400 focus-visible:ring-primary"
                   required
                 />
+                <div className="sr-only" aria-hidden="true">
+                  <label htmlFor="waitlist-website">Leave this field empty</label>
+                  <input id="waitlist-website" type="text" name="website" tabIndex={-1} autoComplete="off" />
+                </div>
                 <Button type="submit" disabled={pending} className="w-full sm:w-auto">
                   {pending ? (
                     <>
@@ -99,6 +108,9 @@ export function Cta() {
                   )}
                 </Button>
               </form>
+              <p role="status" aria-live="polite" className="mt-4 text-sm text-slate-300">
+                {pending ? "Submitting..." : state.message ?? ""}
+              </p>
             </div>
           </div>
         </div>

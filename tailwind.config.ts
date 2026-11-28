@@ -10,13 +10,13 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        body: ['Inter', 'sans-serif'],
-        headline: ['Inter', 'sans-serif'],
+        body: ['var(--font-inter)', 'sans-serif'],
+        headline: ['var(--font-inter)', 'sans-serif'],
         code: ['monospace'],
-        display: ['"Playfair Display"', 'serif'],
-        'sans-aesthetic': ['Poppins', 'sans-serif'],
-        'roboto': ['Roboto', 'sans-serif'],
-        'sans-pedia': ['Nunito', 'sans-serif'],
+        display: ['var(--font-playfair)', 'serif'],
+        'sans-aesthetic': ['var(--font-poppins)', 'sans-serif'],
+        'roboto': ['var(--font-roboto)', 'sans-serif'],
+        'sans-pedia': ['var(--font-nunito)', 'sans-serif'],
       },
       colors: {
         background: 'hsl(var(--background))',

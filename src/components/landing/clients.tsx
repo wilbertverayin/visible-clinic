@@ -7,13 +7,13 @@ const clients = [
   {
     name: "Jomel Lapides, MD, DPBO",
     href: "https://jomellapides.visibleclinic.com/",
-    imageSrc: "/client-jomel-lapides.png",
+    imageSrc: "/client-jomel-lapides.webp",
     imageHint: "ophthalmologist website screenshot"
   },
   {
     name: "ClearVision & Little Stars Eye Clinic & Pediatric Care",
-    href: "https://clearvisionlittestars.visibleclinic.com/",
-    imageSrc: "/client-vision-stars.png",
+    href: "https://clearvisionlittlestars.visibleclinic.com/",
+    imageSrc: "/client-vision-stars.webp",
     imageHint: "ophthalmologist website screenshot"
   },
 ];
@@ -46,7 +46,7 @@ export function Clients() {
                   <div className="aspect-video relative">
                       <Image
                       src={client.imageSrc}
-                      alt={client.name}
+                      alt={`Screenshot of the ${client.name} website`}
                       fill
                       className="object-cover"
                       data-ai-hint={client.imageHint}

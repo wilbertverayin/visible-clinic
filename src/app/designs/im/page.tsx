@@ -171,7 +171,7 @@ export default function InternalMedicinePage() {
                          </p>
                          <div className="mt-6 flex items-center justify-center gap-4">
                             <Image
-                                src="/testimonials/patient-female-1.png"
+                                src="/testimonials/female1.jpg"
                                 alt="Patient photo"
                                 width={60}
                                 height={60}

@@ -80,9 +80,9 @@ const WhyChooseUsSection = () => (
 );
 
 const testimonials = [
-    { name: "Dr. Elena Reyes, MD", text: "Clinico Labs is my go-to for reliable and fast diagnostic results. Their professionalism is unmatched.", avatarHint: "doctor portrait female", avatarSrc: "/testimonials/doctor-female-1.png" },
-    { name: "Mark B.", text: "The online portal is so convenient for accessing my family's results. The staff were also very accommodating during our visit.", avatarHint: "smiling man portrait", avatarSrc: "/testimonials/man-1.png" },
-    { name: "Angela S.", text: "I was impressed with the cleanliness and efficiency of the lab. My results came back much faster than I expected. Highly recommended!", avatarHint: "smiling woman portrait", avatarSrc: "/testimonials/woman-1.png" },
+    { name: "Dr. Elena Reyes, MD", text: "Clinico Labs is my go-to for reliable and fast diagnostic results. Their professionalism is unmatched.", avatarHint: "doctor portrait female", avatarSrc: "/testimonials/female2.jpg" },
+    { name: "Mark B.", text: "The online portal is so convenient for accessing my family's results. The staff were also very accommodating during our visit.", avatarHint: "smiling man portrait", avatarSrc: "/testimonials/male1.jpg" },
+    { name: "Angela S.", text: "I was impressed with the cleanliness and efficiency of the lab. My results came back much faster than I expected. Highly recommended!", avatarHint: "smiling woman portrait", avatarSrc: "/testimonials/female3.jpg" },
 ];
 
 const TestimonialsSection = () => (

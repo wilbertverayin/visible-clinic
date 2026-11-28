@@ -61,7 +61,7 @@ const AestheticPage = () => {
                 </div>
                 <div className="aspect-[4/5] md:aspect-auto md:h-full relative rounded-2xl overflow-hidden shadow-xl">
                     <Image
-                        src="/aesthetic/image.png"
+                        src="/aesthetic/image.webp"
                         alt="Doctor for Belle Aesthetic & Wellness Group"
                         fill
                         className="object-cover"

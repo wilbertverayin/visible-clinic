@@ -8,7 +8,6 @@ import { HowItWorks } from "@/components/landing/how-it-works";
 import { Pricing } from "@/components/landing/pricing";
 import { Footer } from "@/components/landing/footer";
 import { Apps } from "@/components/landing/apps";
-import { Designs } from "@/components/landing/designs";
 import { Clients } from "@/components/landing/clients";
 
 export default function Home() {
@@ -27,9 +26,6 @@ export default function Home() {
         <AnimatedSection>
           <Apps />
         </AnimatedSection>
-        {/* <AnimatedSection>
-          <Designs />
-        </AnimatedSection> */}
         <AnimatedSection>
           <Clients />
         </AnimatedSection>

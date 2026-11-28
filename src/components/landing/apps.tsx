@@ -8,21 +8,21 @@ const apps = [
     title: "OnlineHPI (Beta)",
     description: "An AI-powered tool to help streamline patient history intake.",
     href: "https://onlinehpi.visibleclinic.com/",
-    imageSrc: "/onlinehpi.png",
+    imageSrc: "/onlinehpi.webp",
     imageHint: "medical history form"
   },
   {
     title: "MedCertGen (Beta)",
     description: "Instantly generate drafts of medical certificates with AI assistance.",
     href: "https://medcertgen.visibleclinic.com/",
-    imageSrc: "/medcertgen.png",
+    imageSrc: "/medcertgen.webp",
     imageHint: "medical certificate document"
   },
   {
     title: "EyeTriage (Beta)",
     description: "An innovative tool for preliminary eye condition triage.",
     href: "https://eyetriage.visibleclinic.com/",
-    imageSrc: "/eyetriage.png",
+    imageSrc: "/eyetriage.webp",
     imageHint: "eye examination app"
   },
 ];
@@ -57,7 +57,7 @@ export function Apps() {
                   <div className="aspect-video relative">
                       <Image
                       src={app.imageSrc}
-                      alt={app.title}
+                      alt={`Screenshot of the ${app.title} app`}
                       fill
                       className="object-cover"
                       data-ai-hint={app.imageHint}
