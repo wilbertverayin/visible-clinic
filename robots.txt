@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://visibleclinic.com/sitemap.xml
