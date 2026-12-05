@@ -11,6 +11,7 @@ const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 
 buildQr($(".qr"));
+handleSignup($(".signup"));
 
 if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   document.documentElement.classList.add("is-animated");
@@ -31,6 +32,32 @@ function buildQr(grid) {
     if (isFinder || seed % 3 !== 0) cell.className = "on";
     grid.append(cell);
   }
+}
+
+function handleSignup(form) {
+  const status = $(".signup__status", form);
+  const button = $("button", form);
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    button.disabled = true;
+    status.classList.remove("is-error");
+    status.textContent = "Sending...";
+    try {
+      const response = await fetch(form.action, {
+        method: "POST",
+        body: new FormData(form),
+        headers: { Accept: "application/json" },
+      });
+      if (!response.ok) throw new Error();
+      form.reset();
+      status.textContent = "Thanks. We will be in touch soon.";
+    } catch {
+      status.classList.add("is-error");
+      status.textContent = "That did not go through. Please try again.";
+    } finally {
+      button.disabled = false;
+    }
+  });
 }
 
 function animate() {

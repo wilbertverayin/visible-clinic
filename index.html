@@ -288,7 +288,16 @@
 
       <section class="cta">
         <h2 class="cta__title">Be the clinic<br /><em>they find.</em></h2>
-        <a class="btn btn--big" href="#pricing" data-magnetic>Choose a plan</a>
+        <form class="signup" action="https://formspree.io/f/mzegplnb" method="POST">
+          <label class="signup__label" for="signup-email">Leave your email and we will get in touch.</label>
+          <div class="signup__row">
+            <input id="signup-email" name="email" type="email" autocomplete="email" placeholder="you@clinic.com" required />
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden />
+            <button class="btn" type="submit">Get in touch</button>
+          </div>
+          <p class="signup__status" role="status" aria-live="polite"></p>
+        </form>
+        <a class="cta__link" href="#pricing">Or see the plans first</a>
       </section>
     </main>
 
