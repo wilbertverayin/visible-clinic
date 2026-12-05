@@ -1002,6 +1002,66 @@ a:focus-visible {
   color: var(--hot);
 }
 
+.signup {
+  display: grid;
+  gap: 1rem;
+  width: min(100%, 34rem);
+}
+
+.signup__label {
+  color: var(--muted);
+}
+
+.signup__row {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.signup__row input {
+  flex: 1 1 14rem;
+  min-width: 0;
+  padding: 1em 1.4em;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--fg);
+  font: inherit;
+}
+
+.signup__row input:focus-visible {
+  outline: 2px solid var(--primary-soft);
+  outline-offset: 2px;
+}
+
+.signup .btn {
+  flex: 1 0 auto;
+  border: 0;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.signup .btn:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.signup__status {
+  min-height: 1.5em;
+  font-size: 0.95rem;
+}
+
+.signup__status.is-error {
+  color: var(--hot);
+}
+
+.cta__link {
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 .footer {
   display: flex;
   justify-content: space-between;
