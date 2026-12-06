@@ -9,8 +9,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="/assets/index-5skLsa3P.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-D2NTSfTi.css">
+    <script type="module" crossorigin src="/assets/index-o4Q-EDdI.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-oNvExv4v.css">
   </head>
   <body>
     <div class="progress" aria-hidden="true"></div>
@@ -26,9 +26,9 @@
       <nav class="nav__links">
         <a href="#build">What you get</a>
         <a href="#tools">Tools</a>
-        <a href="#pricing">Pricing</a>
+        <a href="#beta">Free beta</a>
       </nav>
-      <a class="btn btn--small" href="#pricing" data-magnetic>See plans</a>
+      <a class="btn btn--small" href="#join" data-magnetic>Join the beta</a>
     </header>
 
     <main>
@@ -44,7 +44,7 @@
             and contact details ready in days.
           </p>
           <div class="hero__actions" data-fade>
-            <a class="btn" href="#pricing" data-magnetic>See plans</a>
+            <a class="btn" href="#join" data-magnetic>Join the free beta</a>
             <a class="btn btn--ghost" href="#build" data-magnetic>What you get</a>
           </div>
         </div>
@@ -209,7 +209,7 @@
               <span class="cert__stamp">Verified</span>
             </div>
             <h3>Verifiable medical certificates</h3>
-            <p>Each certificate carries a QR code, so an employer or school can confirm it is real. Included in Premium.</p>
+            <p>Each certificate carries a QR code, so an employer or school can confirm it is real. Included in the beta.</p>
           </article>
           <article class="tool" data-tilt>
             <div class="chat">
@@ -230,50 +230,28 @@
         <div class="how__list">
           <span class="how__line"><i></i></span>
           <div class="how__step" data-reveal><span class="num">01</span><h3>We talk</h3><p>A short call about your practice, services and schedule.</p></div>
-          <div class="how__step" data-reveal><span class="num">02</span><h3>We build</h3><p>Your site, from a specialty template, on your own domain.</p></div>
+          <div class="how__step" data-reveal><span class="num">02</span><h3>We build</h3><p>Your site, from a specialty template, on its own web address.</p></div>
           <div class="how__step" data-reveal><span class="num">03</span><h3>You go live</h3><p>You review, we launch, and patients can find you.</p></div>
         </div>
       </section>
 
-      <section class="pricing" id="pricing">
-        <p class="eyebrow" data-reveal>Pricing</p>
-        <h2 class="title" data-reveal>One-time fee. <em>In pesos.</em></h2>
-        <div class="pricing__grid">
-          <article class="plan" data-tilt>
-            <h3>Basic</h3>
-            <p class="price">Php <span data-price="9999">9,999</span></p>
-            <ul>
-              <li>Custom website design</li>
-              <li>Up to 10 curated icons or stock photos</li>
-              <li>Image optimization</li>
-              <li>Expert content review</li>
-              <li>Screen testing for common devices</li>
-            </ul>
-          </article>
+      <section class="pricing" id="beta">
+        <p class="eyebrow" data-reveal>Free beta</p>
+        <h2 class="title" data-reveal>Free while <em>we're in beta.</em></h2>
+        <div class="pricing__grid pricing__grid--single">
           <article class="plan plan--featured" data-tilt>
-            <h3>Classic</h3>
-            <p class="price">Php <span data-price="19999">19,999</span></p>
+            <h3>Beta clinic</h3>
+            <p class="price">Free</p>
             <ul>
-              <li>Custom website design</li>
-              <li>Up to five responsive web pages</li>
-              <li>Up to 15 curated icons or stock photos</li>
-              <li>Expert content review</li>
-              <li>Image optimization</li>
-              <li>Screen testing for common devices</li>
+              <li>Website from your specialty template</li>
+              <li>Profile, schedule, HMOs, map and contact</li>
+              <li>Booking link to the channel you already use</li>
+              <li>Google Business Profile setup</li>
+              <li>Beta clinic tools: verifiable certificates and Taglish intake</li>
+              <li>Live on your own visibleclinic.com address</li>
             </ul>
-          </article>
-          <article class="plan" data-tilt>
-            <h3>Premium</h3>
-            <p class="price">Php <span data-price="29999">29,999</span></p>
-            <ul>
-              <li>Custom website design</li>
-              <li>More than five responsive web pages</li>
-              <li>Up to 30 curated icons or stock photos</li>
-              <li>Expert content review</li>
-              <li>Image optimization</li>
-              <li>Screen testing for common devices</li>
-              <li>Medical certificate generator and verification</li>
-            </ul>
+            <p class="plan__note">No payment and no card. In return, we ask for your honest feedback.</p>
+            <a class="btn" href="#join" data-magnetic>Join the beta</a>
           </article>
         </div>
       </section>
@@ -285,10 +263,10 @@
         </a>
       </section>
 
-      <section class="cta">
+      <section class="cta" id="join">
         <h2 class="cta__title">Be the clinic<br /><em>they find.</em></h2>
         <form class="signup" action="https://formspree.io/f/mzegplnb" method="POST">
-          <label class="signup__label" for="signup-name">Tell us about your clinic and we will get in touch.</label>
+          <label class="signup__label" for="signup-name">Tell us about your clinic to join the free beta. We will get in touch.</label>
           <div class="signup__row">
             <input id="signup-name" name="name" type="text" autocomplete="name" placeholder="Your name" aria-label="Your name" required />
             <input id="signup-specialty" name="specialty" type="text" placeholder="Specialty" aria-label="Specialty" />
@@ -296,11 +274,11 @@
             <input id="signup-phone" name="phone" type="tel" autocomplete="tel" placeholder="Mobile number" aria-label="Mobile number" />
             <input id="signup-email" name="email" type="email" autocomplete="email" placeholder="you@clinic.com" aria-label="Email" required />
             <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden />
-            <button class="btn" type="submit">Get in touch</button>
+            <button class="btn" type="submit">Join the beta</button>
           </div>
           <p class="signup__status" role="status" aria-live="polite"></p>
         </form>
-        <a class="cta__link" href="#pricing">Or see the plans first</a>
+        <a class="cta__link" href="#beta">Or see what the beta includes</a>
       </section>
     </main>
 
