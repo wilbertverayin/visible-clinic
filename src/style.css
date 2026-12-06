@@ -918,6 +918,17 @@ a:focus-visible {
   margin: 0.2rem 0 0.6rem;
 }
 
+.pricing__grid--single {
+  grid-template-columns: minmax(0, 560px);
+  justify-content: center;
+}
+
+.plan__note {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin: 1.4rem 0;
+}
+
 .plan--featured {
   background: linear-gradient(170deg, rgba(123, 63, 242, 0.45), var(--card));
   border-color: rgba(183, 156, 255, 0.5);
