@@ -193,9 +193,6 @@ a:focus-visible {
 
 .nav__logo img {
   display: block;
-  padding: 3px;
-  border-radius: 8px;
-  background: #fff;
 }
 
 .nav__links {
