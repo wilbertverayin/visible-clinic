@@ -148,19 +148,25 @@ function statement() {
 
 function build() {
   const steps = $$(".build__steps li");
-  gsap.set(steps, { autoAlpha: 0, y: 30 });
-  gsap.set(".build [data-part]", { autoAlpha: 0, y: 40, scale: 0.92 });
+  // Step 1 and its part of the mock start visible, so the pinned section never
+  // shows as an empty screen when someone scrolls in fast or lands mid-way.
+  gsap.set(steps.slice(1), { autoAlpha: 0, y: 30 });
+  gsap.set($$(".build [data-part]").filter((part) => part.dataset.part !== "0"), { autoAlpha: 0, y: 40, scale: 0.92 });
+  gsap.set(".build__bar i", { scaleX: 1 / steps.length });
 
   const timeline = gsap.timeline({
     defaults: { ease: "power2.out" },
-    scrollTrigger: { trigger: ".build", start: "top top", end: `+=${steps.length * 90}%`, pin: true, scrub: 0.6 },
+    // About half a screen of scrolling per step (was 90%, so 4.5 screens in all).
+    scrollTrigger: { trigger: ".build", start: "top top", end: `+=${steps.length * 45}%`, pin: true, scrub: 0.6 },
   });
 
   steps.forEach((step, i) => {
-    timeline
-      .to(step, { autoAlpha: 1, y: 0, duration: 0.4 })
-      .to(`.build [data-part="${i}"]`, { autoAlpha: 1, y: 0, scale: 1, duration: 0.5 }, "<0.1")
-      .to(".build__bar i", { scaleX: (i + 1) / steps.length, duration: 0.5, ease: "none" }, "<");
+    if (i > 0) {
+      timeline
+        .to(step, { autoAlpha: 1, y: 0, duration: 0.4 })
+        .to(`.build [data-part="${i}"]`, { autoAlpha: 1, y: 0, scale: 1, duration: 0.5 }, "<0.1")
+        .to(".build__bar i", { scaleX: (i + 1) / steps.length, duration: 0.5, ease: "none" }, "<");
+    }
     if (i < steps.length - 1) timeline.to(step, { autoAlpha: 0, y: -30, duration: 0.3 }, "+=0.5");
   });
   timeline.to({}, { duration: 0.5 });

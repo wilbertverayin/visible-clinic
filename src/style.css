@@ -321,7 +321,7 @@ a:focus-visible {
 }
 
 .is-animated .build__steps {
-  min-height: 15em;
+  min-height: 19em;
 }
 
 .is-animated .build__steps li {
