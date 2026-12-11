@@ -4,6 +4,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { SplitText } from "gsap/SplitText";
 import Lenis from "lenis";
+import { createWaitlistClient, joinWaitlist, validate } from "./signup.js";
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
@@ -37,23 +38,42 @@ function buildQr(grid) {
 function handleSignup(form) {
   const status = $(".signup__status", form);
   const button = $("button", form);
+  const client = createWaitlistClient();
+  const fields = $$("input[name]", form);
+
+  const report = (message, isError) => {
+    status.classList.toggle("is-error", isError);
+    status.textContent = message;
+  };
+
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
+    if (form.elements._gotcha.value) return;
+
+    const { clean, errors } = validate(Object.fromEntries(new FormData(form)));
+    fields.forEach((input) => {
+      if (errors[input.name]) input.setAttribute("aria-invalid", "true");
+      else input.removeAttribute("aria-invalid");
+    });
+    const firstInvalid = fields.find((input) => errors[input.name]);
+    if (firstInvalid) {
+      report(errors[firstInvalid.name], true);
+      firstInvalid.focus();
+      return;
+    }
+    if (!client) {
+      report("Signups are not available right now. Please try again later.", true);
+      return;
+    }
+
     button.disabled = true;
-    status.classList.remove("is-error");
-    status.textContent = "Sending...";
+    report("Sending...", false);
     try {
-      const response = await fetch(form.action, {
-        method: "POST",
-        body: new FormData(form),
-        headers: { Accept: "application/json" },
-      });
-      if (!response.ok) throw new Error();
+      await joinWaitlist(client, clean);
       form.reset();
-      status.textContent = "Thanks. We will be in touch soon.";
+      report("Thanks. We will be in touch soon.", false);
     } catch {
-      status.classList.add("is-error");
-      status.textContent = "That did not go through. Please try again.";
+      report("That did not go through. Please try again.", true);
     } finally {
       button.disabled = false;
     }
