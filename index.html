@@ -283,15 +283,20 @@
 
       <section class="cta" id="join">
         <h2 class="cta__title">Be the clinic<br /><em>they find.</em></h2>
-        <form class="signup" action="https://formspree.io/f/mzegplnb" method="POST">
+        <form class="signup" novalidate>
           <label class="signup__label" for="signup-name">Tell us about your clinic to join the free beta. We will get in touch.</label>
           <div class="signup__row">
-            <input id="signup-name" name="name" type="text" autocomplete="name" placeholder="Your name" aria-label="Your name" required />
-            <input id="signup-specialty" name="specialty" type="text" placeholder="Specialty" aria-label="Specialty" />
-            <input id="signup-clinic" name="clinic" type="text" autocomplete="organization" placeholder="Clinic name" aria-label="Clinic name" />
-            <input id="signup-phone" name="phone" type="tel" autocomplete="tel" placeholder="Mobile number" aria-label="Mobile number" />
-            <input id="signup-email" name="email" type="email" autocomplete="email" placeholder="you@clinic.com" aria-label="Email" required />
-            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden />
+            <label class="sr-only" for="signup-name">Your name</label>
+            <input id="signup-name" name="name" type="text" autocomplete="name" placeholder="Your name" maxlength="120" required aria-required="true" />
+            <label class="sr-only" for="signup-specialty">Specialty</label>
+            <input id="signup-specialty" name="specialty" type="text" placeholder="Specialty" maxlength="120" />
+            <label class="sr-only" for="signup-clinic">Clinic name</label>
+            <input id="signup-clinic" name="clinic" type="text" autocomplete="organization" placeholder="Clinic name" maxlength="160" />
+            <label class="sr-only" for="signup-phone">Mobile number</label>
+            <input id="signup-phone" name="phone" type="tel" autocomplete="tel" placeholder="Mobile number" maxlength="40" />
+            <label class="sr-only" for="signup-email">Email</label>
+            <input id="signup-email" name="email" type="email" autocomplete="email" placeholder="you@clinic.com" maxlength="254" required aria-required="true" />
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" hidden />
             <button class="btn" type="submit">Join the beta</button>
           </div>
           <p class="signup__status" role="status" aria-live="polite"></p>
