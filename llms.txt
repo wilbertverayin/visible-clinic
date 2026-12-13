@@ -1,0 +1,23 @@
+# Visible Clinic
+
+> Visible Clinic builds done-for-you websites and digital tools for independent clinics in the Philippines.
+
+For independent doctors and clinics whose patients search online before choosing a doctor.
+We build the clinic website with schedule, HMOs and contact details, and offer clinic tools in free beta.
+The tools below are demos for evaluation, not medical devices, and do not replace a clinician's judgment.
+
+## Pages
+- [Visible Clinic](https://visibleclinic.com/): Home page with what you get, clinic tools and the free beta signup.
+
+## Tools
+- [EyeTriage](https://eyetriage.visibleclinic.com/): Free AI eye triage support for nurses, midwives and doctors in the Philippines; returns a referral level with the reasoning.
+- [OnlineHPI](https://onlinehpi.visibleclinic.com/): A conversational pain and symptom assessment.
+- [MedCertGen](https://medcertgen.visibleclinic.com/): Generates medical certificates.
+- [Medagram](https://medagram.visibleclinic.com/): Streamlined communication for medical professionals.
+- [VisibleMD](https://medstaff-connect.visibleclinic.com/): A professional network and job board for doctors in the Philippines.
+- [Retina Scan](https://retinal-diagnostic.visibleclinic.com/): AI-powered ophthalmic analysis demo.
+
+## Related
+- [Jomel Lapides, MD, DPBO](https://jomellapides.visibleclinic.com/): Clinic website built by Visible Clinic.
+- [David Marco Magpantay, MD, DPBO](https://davidmagpantay.visibleclinic.com/): Clinic website built by Visible Clinic.
+- [ClearVision Eye Clinic and Little Stars Pediatric Clinic](https://clearvisionlittlestars.visibleclinic.com/): Clinic website built by Visible Clinic.
